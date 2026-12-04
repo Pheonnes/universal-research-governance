@@ -11,7 +11,7 @@
 | Project | Canonical GitHub repository | Dropbox evidence root | Source monitoring | Status |
 |---|---|---|---|---|
 | Aniimo Research | https://github.com/Pheonnes/aniimo-research | Not verified in this register | 15-minute schedule active; workflow and data-validation runs verified successful after 15-minute rotation update | ACTIVE |
-| My Hero Academia Research | https://github.com/Pheonnes/My-Hero-Academia-Research | `/My Hero Academia Research` (exact Dropbox folder recursively inspected; only the existing Paper foundation document, revision 4, present) | Cron `17,47 * * * *` and manual dispatch configured. This 30-minute cadence follows the explicit project instruction and is a documented project-specific override to the 15-minute Bootstrap default. Runs #2 and #3 (push-triggered) succeeded; run #3 logs verify 2/2 checks and successful monitor-state commit. Run #1 failed at non-fast-forward push; workflow was revised to rebase before pushing. No scheduled-triggered run observed yet. | ACTIVE — 30-MINUTE PROJECT OVERRIDE; SCHEDULED EXECUTION VERIFICATION PENDING |
+| My Hero Academia Research | https://github.com/Pheonnes/My-Hero-Academia-Research | `/My Hero Academia Research` (exact Dropbox folder recursively inspected; only the existing Paper foundation document, revision 4, present) | Cron `*/15 * * * *` and manual dispatch configured; project aligned to the universal 15-minute standard. Runs #2 and #3 (push-triggered) succeeded; run #3 logs verify 2/2 checks and successful monitor-state commit. Run #1 failed at non-fast-forward push; workflow was revised to rebase before pushing. No scheduled-triggered run observed yet. | ACTIVE — 15-MINUTE CADENCE; SCHEDULED EXECUTION VERIFICATION PENDING |
 
 ## Governance repository
 
@@ -22,7 +22,7 @@
 ## My Hero Academia verification detail
 
 - Dropbox root was recursively listed through all descendants with no further pages. It contains exactly one item: the existing project foundation Paper document, `My Hero Academia Research — Project Foundation & Research Architecture.paper`, read successfully at revision 4. No separate evidence exports, screenshots, source snapshots, or nested folders were present under this root at the time of inspection.
-- The project's GitHub workflow is ACTIVE and declares cron `17,47 * * * *` plus manual dispatch.
+- The project's GitHub workflow is ACTIVE and declares cron `*/15 * * * *` plus manual dispatch.
 - Run #1 (push event) failed at the Git push step with a non-fast-forward rejection. Run #2 succeeded after the workflow was changed to rebase before pushing. Run #3 succeeded after a source returning HTTP 403 was removed from rotation.
 - Run #3 logs confirm 2/2 checks succeeded: official anime site returned HTTP 304 (unchanged), CBR established a baseline; zero content changes were detected. Both successful runs were push-triggered, not schedule-triggered.
 - The monitor configuration contains multiple candidate sources, but the current state file contains baselines for only the official anime site and CBR. Other sources are not yet baseline-complete.
