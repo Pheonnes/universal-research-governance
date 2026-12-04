@@ -3,15 +3,15 @@
 **Purpose:** Track the independent research repositories governed by the Universal Research Governance Protocol and verify their shared automation baseline.
 
 **Last verified:** 2026-12-03 (project-local date)  
-**Standard source-monitor cadence:** Every 30 minutes at :17 and :47 UTC  
+**Standard source-monitor cadence:** Every 15 minutes at :00, :15, :30 and :45 UTC  
 **Repository visibility checked:** All three repositories listed below were returned as public by the connected GitHub integration.
 
 ## Active research projects
 
 | Project | Canonical GitHub repository | Dropbox evidence root | Source monitoring | Status |
 |---|---|---|---|---|
-| Aniimo Research | https://github.com/Pheonnes/aniimo-research | Not verified in this register | 30-minute schedule active; workflow and data-validation runs verified successful after half-hour rotation update | ACTIVE |
-| My Hero Academia Research | https://github.com/Pheonnes/My-Hero-Academia-Research | `/My Hero Academia Research` (exact Dropbox folder inspected; existing Paper foundation document present) | Cron `:17 and :47 UTC` and manual dispatch configured. Runs #2 and #3 (push-triggered) succeeded; run #3 logs verify 2/2 checks and successful monitor-state commit. Run #1 failed at non-fast-forward push; workflow was revised to rebase before pushing. No scheduled-triggered run observed yet. | ACTIVE — SCHEDULED EXECUTION VERIFICATION PENDING |
+| Aniimo Research | https://github.com/Pheonnes/aniimo-research | Not verified in this register | 15-minute schedule active; workflow and data-validation runs verified successful after half-hour rotation update | ACTIVE |
+| My Hero Academia Research | https://github.com/Pheonnes/My-Hero-Academia-Research | `/My Hero Academia Research` (exact Dropbox folder inspected; existing Paper foundation document present) | Cron `*/15 * * * *` and manual dispatch configured. Runs #2 and #3 (push-triggered) succeeded; run #3 logs verify 2/2 checks and successful monitor-state commit. Run #1 failed at non-fast-forward push; workflow was revised to rebase before pushing. No scheduled-triggered run observed yet. | ACTIVE — SCHEDULED EXECUTION VERIFICATION PENDING |
 
 ## Governance repository
 
