@@ -11,7 +11,7 @@
 | Project | Canonical GitHub repository | Dropbox evidence root | Source monitoring | Status |
 |---|---|---|---|---|
 | Aniimo Research | https://github.com/Pheonnes/aniimo-research | Not verified in this register | 30-minute schedule active; workflow and data-validation runs verified successful after half-hour rotation update | ACTIVE |
-| My Hero Academia Research | https://github.com/Pheonnes/My-Hero-Academia-Research | Not verified in this register | 30-minute schedule active; initial workflow run #2 verified successful (1/2 checks succeeded; official site baseline stored); one source returning HTTP 403 removed from rotation | CONFIGURED — BASELINE PENDING |
+| My Hero Academia Research | https://github.com/Pheonnes/My-Hero-Academia-Research | `/My Hero Academia Research` (exact Dropbox folder inspected; existing Paper foundation document present) | Cron `:17 and :47 UTC` and manual dispatch configured. Runs #2 and #3 (push-triggered) succeeded; run #3 logs verify 2/2 checks and successful monitor-state commit. Run #1 failed during initial setup. No scheduled-triggered run observed yet. | ACTIVE — SCHEDULED EXECUTION VERIFICATION PENDING |
 
 ## Governance repository
 
