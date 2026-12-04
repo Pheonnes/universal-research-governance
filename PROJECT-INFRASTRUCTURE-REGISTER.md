@@ -2,7 +2,7 @@
 
 **Purpose:** Track the independent research repositories governed by the Universal Research Governance Protocol and verify their shared automation baseline.
 
-**Last verified:** 2026-12-03  
+**Last verified:** 2026-12-03 (project-local date)  
 **Standard source-monitor cadence:** Every 30 minutes at :17 and :47 UTC  
 **Repository visibility checked:** All three repositories listed below were returned as public by the connected GitHub integration.
 
@@ -11,13 +11,23 @@
 | Project | Canonical GitHub repository | Dropbox evidence root | Source monitoring | Status |
 |---|---|---|---|---|
 | Aniimo Research | https://github.com/Pheonnes/aniimo-research | Not verified in this register | 30-minute schedule active; workflow and data-validation runs verified successful after half-hour rotation update | ACTIVE |
-| My Hero Academia Research | https://github.com/Pheonnes/My-Hero-Academia-Research | `/My Hero Academia Research` (exact Dropbox folder inspected; existing Paper foundation document present) | Cron `:17 and :47 UTC` and manual dispatch configured. Runs #2 and #3 (push-triggered) succeeded; run #3 logs verify 2/2 checks and successful monitor-state commit. Run #1 failed during initial setup. No scheduled-triggered run observed yet. | ACTIVE — SCHEDULED EXECUTION VERIFICATION PENDING |
+| My Hero Academia Research | https://github.com/Pheonnes/My-Hero-Academia-Research | `/My Hero Academia Research` (exact Dropbox folder inspected; existing Paper foundation document present) | Cron `:17 and :47 UTC` and manual dispatch configured. Runs #2 and #3 (push-triggered) succeeded; run #3 logs verify 2/2 checks and successful monitor-state commit. Run #1 failed at non-fast-forward push; workflow was revised to rebase before pushing. No scheduled-triggered run observed yet. | ACTIVE — SCHEDULED EXECUTION VERIFICATION PENDING |
 
 ## Governance repository
 
 | Function | Repository | Monitoring |
 |---|---|---|
 | Universal governance and infrastructure standard | https://github.com/Pheonnes/universal-research-governance | No recurring source poll. This repository is the control plane; changes are versioned through GitHub commits. |
+
+## My Hero Academia verification detail
+
+- Dropbox root immediate listing was inspected and pagination completed. It contains the existing project foundation Paper document, `My Hero Academia Research — Project Foundation & Research Architecture.paper`. No separate evidence exports, screenshots or source snapshots were visible at the root. This is not a claim that no nested evidence exists elsewhere.
+- The project's GitHub workflow is ACTIVE and declares cron `17,47 * * * *` plus manual dispatch.
+- Run #1 (push event) failed at the Git push step with a non-fast-forward rejection. Run #2 succeeded after the workflow was changed to rebase before pushing. Run #3 succeeded after a source returning HTTP 403 was removed from rotation.
+- Run #3 logs confirm 2/2 checks succeeded: official anime site returned HTTP 304 (unchanged), CBR established a baseline; zero content changes were detected. Both successful runs were push-triggered, not schedule-triggered.
+- The monitor configuration contains multiple candidate sources, but the current state file contains baselines for only the official anime site and CBR. Other sources are not yet baseline-complete.
+- A Fandom episode-index source returned HTTP 403 and was excluded. No access restriction was bypassed.
+- Monitor changes remain UNREVIEWED leads; the script does not edit canonical facts.
 
 ## Shared operating rules
 
