@@ -10,8 +10,8 @@
 
 | Project | Canonical GitHub repository | Dropbox evidence root | Source monitoring | Status |
 |---|---|---|---|---|
-| Aniimo Research | https://github.com/Pheonnes/aniimo-research | Not verified in this register | 30-minute schedule configured; workflow previously completed a successful baseline run; half-hour rotation applied | ACTIVE |
-| My Hero Academia Research | https://github.com/Pheonnes/My-Hero-Academia-Research | Not verified in this register | 30-minute schedule and project-specific source list created; initial run not yet verified | CONFIGURED — BASELINE PENDING |
+| Aniimo Research | https://github.com/Pheonnes/aniimo-research | Not verified in this register | 30-minute schedule active; workflow and data-validation runs verified successful after half-hour rotation update | ACTIVE |
+| My Hero Academia Research | https://github.com/Pheonnes/My-Hero-Academia-Research | Not verified in this register | 30-minute schedule active; initial workflow run #2 verified successful (1/2 checks succeeded; official site baseline stored); one source returning HTTP 403 removed from rotation | CONFIGURED — BASELINE PENDING |
 
 ## Governance repository
 
