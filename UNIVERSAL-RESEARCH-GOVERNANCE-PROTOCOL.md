@@ -433,9 +433,9 @@ A project is not initialized merely because folders or repositories exist. Its f
 Every active research project with a GitHub repository should use the shared baseline monitoring standard, unless a documented project-specific reason makes monitoring inappropriate.
 
 ### Standard cadence
-- Run source checks every 30 minutes, at :17 and :47 UTC.
+- Run source checks every 15 minutes, at :00, :15, :30 and :45 UTC.
 - Each run should check the project's highest-priority official or primary source plus one rotating secondary source, unless the project has a justified alternative.
-- Rotate secondary sources by 30-minute time slot so repeated runs do not repeatedly select the same source.
+- Rotate secondary sources by 15-minute time slot so repeated runs do not repeatedly select the same source.
 - Provide manual workflow dispatch for immediate checks.
 - Use GitHub Actions standard hosted runners and standard-library tooling where practical; do not introduce a mandatory paid API or paid automation service.
 
@@ -464,7 +464,7 @@ GitHub Actions detects source changes; it does not perform semantic research, fa
 For each new research repository:
 1. Review the existing source register and project-specific evidence rules.
 2. Add a project-local `data/research-monitor/sources.json` with at least one primary and one secondary source.
-3. Add the project-local monitor script and scheduled workflow using the standard 30-minute cadence.
+3. Add the project-local monitor script and scheduled workflow using the standard 15-minute cadence.
 4. Add a concise monitor README describing scope, files, limitations, and review requirements.
 5. Run the workflow manually once and verify the first baseline.
 6. Add the repository and verification state to the infrastructure register.
