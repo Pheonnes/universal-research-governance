@@ -22,7 +22,7 @@ Research → verify → document → categorize → catalog → integrate into t
 Avoid redundant research. Check existing records and completed work first. Track objectives, sources, evidence, verification status, contradictions, outstanding questions, and next priorities. A research discovery is not complete until it is integrated and audited.
 
 ## Automated monitoring
-Every active research project should use its project-local 30-minute GitHub Actions source monitor, scheduled at :17 and :47 UTC. The monitor detects page changes; it does not perform semantic research or verify facts. Treat every detected change as UNREVIEWED until investigated. Never automatically promote monitor events into canonical project facts.
+Every active research project should use its project-local 15-minute GitHub Actions source monitor, scheduled at :00, :15, :30 and :45 UTC. The monitor detects page changes; it does not perform semantic research or verify facts. Treat every detected change as UNREVIEWED until investigated. Never automatically promote monitor events into canonical project facts.
 
 ## Honest execution reporting
 Distinguish between research completed, documentation prepared, GitHub changes committed and verified, Dropbox evidence uploaded and verified, and work blocked or unsynced. Never claim background ChatGPT reasoning, cross-chat synchronization, or external changes unless actually supported and verified.
