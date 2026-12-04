@@ -427,6 +427,50 @@ Prioritize permanent foundation development, accurate documentation, cataloging,
 
 A project is not initialized merely because folders or repositories exist. Its foundation, governance, research structure and operational requirements must be established and verified.
 
+
+## 20. Universal Automated Source Monitoring
+
+Every active research project with a GitHub repository should use the shared baseline monitoring standard, unless a documented project-specific reason makes monitoring inappropriate.
+
+### Standard cadence
+- Run source checks every 30 minutes, at :17 and :47 UTC.
+- Each run should check the project's highest-priority official or primary source plus one rotating secondary source, unless the project has a justified alternative.
+- Rotate secondary sources by 30-minute time slot so repeated runs do not repeatedly select the same source.
+- Provide manual workflow dispatch for immediate checks.
+- Use GitHub Actions standard hosted runners and standard-library tooling where practical; do not introduce a mandatory paid API or paid automation service.
+
+### Project isolation
+- Each project keeps its own source configuration, fingerprints, change log, and workflow state inside its own repository.
+- The governance repository stores the universal standard, reusable guidance, and infrastructure register only. It must not become a shared store for project-specific findings or evidence.
+- Each project uses its own source register and verification rules. Source lists must not be copied between projects without relevance review.
+- A new project is added to the infrastructure register only after its repository and monitoring configuration are verified.
+
+### Change detection and evidence rules
+- A first successful fetch creates a baseline only; it does not prove that no recent changes occurred.
+- A changed page fingerprint creates an UNREVIEWED lead, not a confirmed fact.
+- Never automatically promote a detected page change into the permanent knowledge foundation or overwrite canonical records.
+- Review detected changes against the project's source hierarchy, continuity rules, publication dates, evidence requirements, and existing records.
+- Preserve the previous state when a fetch fails, is blocked, returns unsupported content, or produces no usable visible text.
+- Record failures in workflow logs and avoid claiming that a source was checked successfully when it was not.
+- Monitor only publicly accessible pages and respect access controls, robots restrictions where applicable, rate limits, and site terms. Do not bypass authentication, paywalls, CAPTCHAs, or technical restrictions.
+
+### Public repository safeguards
+All monitored project repositories are public in the current registered configuration. Never commit API keys, access tokens, passwords, private personal information, private Dropbox links, confidential source files, or other sensitive material. Review configuration and generated logs before adding new data types. Keep credentials out of repository files and avoid adding secrets unless a separate, explicitly authorized workflow requires them.
+
+### Operational limits
+GitHub Actions detects source changes; it does not perform semantic research, fact verification, or autonomous ChatGPT reasoning. ChatGPT or an explicitly configured research process must review the change leads and complete the research-to-foundation workflow. Do not describe the monitor as an autonomous researcher or claim that ChatGPT is continuously reasoning in the background.
+
+### New-project onboarding
+For each new research repository:
+1. Review the existing source register and project-specific evidence rules.
+2. Add a project-local `data/research-monitor/sources.json` with at least one primary and one secondary source.
+3. Add the project-local monitor script and scheduled workflow using the standard 30-minute cadence.
+4. Add a concise monitor README describing scope, files, limitations, and review requirements.
+5. Run the workflow manually once and verify the first baseline.
+6. Add the repository and verification state to the infrastructure register.
+7. Confirm that detected changes remain unreviewed until investigated.
+
+
 ---
 
 ## Governance application note
