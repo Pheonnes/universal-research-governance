@@ -475,4 +475,6 @@ For each new research repository:
 
 ## Governance application note
 
+The [Project Infrastructure Register](PROJECT-INFRASTRUCTURE-REGISTER.md) records the current project repositories, Dropbox-root verification status, and monitoring deployment state.
+
 This repository defines the universal operating standard. Each project repository remains the authoritative home of that project's own foundation and research. Each project Dropbox root remains the archive for its own originals and evidence. Project-specific registers should record the applicable repository and Dropbox locations, current status and last verified reconciliation. This governance repository must not become a shared storage location for project-specific findings.
