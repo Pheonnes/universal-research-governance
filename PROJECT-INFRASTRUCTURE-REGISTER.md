@@ -10,7 +10,7 @@
 
 | Project | Canonical GitHub repository | Dropbox evidence root | Source monitoring | Status |
 |---|---|---|---|---|
-| Aniimo Research | https://github.com/Pheonnes/aniimo-research | Not verified in this register | 15-minute schedule active; workflow and data-validation runs verified successful after half-hour rotation update | ACTIVE |
+| Aniimo Research | https://github.com/Pheonnes/aniimo-research | Not verified in this register | 15-minute schedule active; workflow and data-validation runs verified successful after 15-minute rotation update | ACTIVE |
 | My Hero Academia Research | https://github.com/Pheonnes/My-Hero-Academia-Research | `/My Hero Academia Research` (exact Dropbox folder recursively inspected; only the existing Paper foundation document, revision 4, present) | Cron `17,47 * * * *` and manual dispatch configured. This 30-minute cadence follows the explicit project instruction and is a documented project-specific override to the 15-minute Bootstrap default. Runs #2 and #3 (push-triggered) succeeded; run #3 logs verify 2/2 checks and successful monitor-state commit. Run #1 failed at non-fast-forward push; workflow was revised to rebase before pushing. No scheduled-triggered run observed yet. | ACTIVE — 30-MINUTE PROJECT OVERRIDE; SCHEDULED EXECUTION VERIFICATION PENDING |
 
 ## Governance repository
